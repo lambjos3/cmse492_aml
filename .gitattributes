@@ -1,1 +1,2 @@
 ca_housing_project/models/random_forest_model.pkl filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text
